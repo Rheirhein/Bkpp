@@ -1,2 +1,0 @@
-# Bkpp
-Tugas UAS
