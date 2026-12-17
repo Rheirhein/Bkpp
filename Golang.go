@@ -6,6 +6,7 @@ func main() {
 	var waktumasuk, waktukeluar, waktuparkir, i, n int
 	var bayarparkir bool
 	var biayaparkir float64
+	fmt.Print("Masukan Jam Masuk dan Jam Keluar : ")
 	fmt.Scanf("%d %d", &waktumasuk, &waktukeluar)
 	waktumasuk = waktumasuk * 60
 	waktukeluar = waktukeluar * 60
