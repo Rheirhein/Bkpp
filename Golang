@@ -3,4 +3,19 @@ package main
 import ("fmt")
 
 func main() {
+	var waktumasuk, waktukeluar, waktuparkir, i, n int
+	var bayarparkir bool
+	var biayaparkir float64
+	fmt.Scanf("%d %d", &waktumasuk, &waktukeluar)
+	waktumasuk = waktumasuk * 60
+	waktukeluar = waktukeluar * 60
+	waktuparkir = waktukeluar - waktumasuk
+	bayarparkir = waktuparkir > 6000
+	
+	if waktumasuk > 132000 || waktumasuk < 48000 || waktukeluar > 132000 || waktukeluar < 48000 {
+		fmt.Println("Parkir Tutup")
+	} else if bayarparkir == false {
+		biayaparkir = 0
+		fmt.Println("(Biaya Parkir : Rp.", biayaparkir, ")")
+	}
      
