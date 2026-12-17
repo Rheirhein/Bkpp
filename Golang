@@ -17,5 +17,13 @@ func main() {
 	} else if bayarparkir == false {
 		biayaparkir = 0
 		fmt.Println("(Biaya Parkir : Rp.", biayaparkir, ")")
+	} else if bayarparkir == true {
+		biayaparkir = 5000
+		n = waktuparkir/6000 - 1
+
+		for i = 1; i <= n; i += 1 {
+            biayaparkir = biayaparkir + float64(2000)
+		}
+		fmt.Println("(Biaya Parkir : Rp.", biayaparkir, ")")
 	}
-     
+}     
