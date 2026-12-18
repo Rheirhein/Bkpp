@@ -8,7 +8,8 @@ func main() {
 	var biayaparkir float64
 	fmt.Print("Masukan Jam Masuk dan Jam Keluar (Contoh : 0800 2200) : ")
 	fmt.Scanf("%d %d", &waktumasuk, &waktukeluar)
-	if waktumasuk > 2400 || waktukeluar > 2400 {
+	
+	if waktumasuk > 2400 || waktukeluar > 2400 || waktumasuk < 800 || waktukeluar < 800{
 		fmt.Println("ERORR : Bilangan Input Salah")
 	} else {
 		waktumasuk = waktumasuk * 60 
