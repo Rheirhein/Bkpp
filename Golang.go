@@ -12,7 +12,7 @@ func main() {
 	fmt.Scanf("%d %d", &waktumasuk, &waktukeluar)
 
 	if waktumasuk > 2400 || waktukeluar > 2400 || waktumasuk < 800 || waktukeluar < 800 {
-		fmt.Println("ERORR : Bilangan Input Salah")
+		fmt.Println("ERORR : Bilangan Input Salah", string('X'))
 	} else {
 		waktumasuk = waktumasuk * 60
 		waktukeluar = waktukeluar * 60
