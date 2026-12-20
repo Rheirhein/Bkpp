@@ -5,14 +5,18 @@ import (
 )
 
 func main() {
-	var waktumasuk, waktukeluar, waktuparkir, i, n int
+	var waktumasuk, waktukeluar, waktuparkir, i, n, mk, mp int
 	var bayarparkir bool
 	var biayaparkir float64
 	fmt.Print("Masukan Jam Masuk dan Jam Keluar (Contoh : 0800 2200) : ")
 	fmt.Scanf("%d %d", &waktumasuk, &waktukeluar)
+    mk = waktukeluar % 100
+	mp = waktuparkir % 100
 
-	if waktumasuk > 2400 || waktukeluar > 2400 || waktumasuk < 800 || waktukeluar < 800 {
+	if waktumasuk > 2400 || waktukeluar > 2400 || waktumasuk < 100 || waktukeluar < 100 || mk > 59 || mp > 59{
 		fmt.Println("ERORR : Bilangan Input Salah", string('X'))
+	} else if waktukeluar < 800 || waktumasuk < 800 {
+		fmt.Println("Parkir Tutup")	
 	} else {
 		waktumasuk = waktumasuk * 60
 		waktukeluar = waktukeluar * 60
