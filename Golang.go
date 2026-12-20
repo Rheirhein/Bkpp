@@ -15,6 +15,8 @@ func main() {
 
 	if waktumasuk > 2359 || waktukeluar > 2359 || waktumasuk < 100 || waktukeluar < 100 || mk > 59 || mm > 59{
 		fmt.Println("ERORR : Bilangan Input Salah", string('X'))
+	} else if waktukeluar < waktumasuk {
+		fmt.Println("ERORR : Program Tidak Melayani Parkir Lebih Dari 24 Jam")	
 	} else if waktukeluar < 800 || waktumasuk < 800 {
 		fmt.Println("Parkir Tutup")	
 	} else {
