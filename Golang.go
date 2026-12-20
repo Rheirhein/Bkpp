@@ -13,7 +13,7 @@ func main() {
     mk = waktukeluar % 100
 	mm = waktumasuk % 100
 
-	if waktumasuk > 2400 || waktukeluar > 2400 || waktumasuk < 100 || waktukeluar < 100 || mk > 59 || mm > 59{
+	if waktumasuk > 2359 || waktukeluar > 2359 || waktumasuk < 100 || waktukeluar < 100 || mk > 59 || mm > 59{
 		fmt.Println("ERORR : Bilangan Input Salah", string('X'))
 	} else if waktukeluar < 800 || waktumasuk < 800 {
 		fmt.Println("Parkir Tutup")	
